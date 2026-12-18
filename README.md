@@ -85,13 +85,11 @@ I enjoy developing backend systems, full-stack applications and intelligent solu
 - Exploring practical AI/ML and cybersecurity applications.
 
 ---
-
 ## 📫 Connect With Me
 
-- **LinkedIn:** [Boddu Varshini](www.linkedin.com/in/varshini-boddu)
+- **LinkedIn:** [Boddu Varshini](https://www.linkedin.com/in/varshini-boddu)
 - **GitHub:** [varshini2605](https://github.com/varshini2605)
 - **Email:** varshiniboddu26@gmail.com
-
 ---
 
 ⭐ *Building, learning and growing through technology.*
